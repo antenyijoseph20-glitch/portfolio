@@ -851,7 +851,7 @@ a {
    12. DARK SKILLS SECTION
    ========================================================= */
 
-#skills {
+.section-dark {
     position: relative;
 
     overflow: hidden;
@@ -872,15 +872,15 @@ a {
     color: white;
 }
 
-#skills .section-label {
+.section-dark .section-label {
     color: #c0c0c0;
 }
 
-#skills h2 {
+.section-dark h2 {
     color: white;
 }
 
-#skills .section-intro {
+.section-dark .section-intro {
     color: #b8b8b8;
 }
 
@@ -1122,8 +1122,70 @@ a {
 }
 
 
+
 /* =========================================================
-   15. CONTACT
+   15. WORK EXPERIENCE
+   ========================================================= */
+
+.work-history-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.work-history-card {
+    padding: 30px;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.work-history-meta {
+    margin-bottom: 14px;
+
+    color: var(--blue-600);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.work-history-card h3 {
+    margin-bottom: 9px;
+
+    color: var(--slate-900);
+    font-size: 1.15rem;
+    line-height: 1.35;
+}
+
+.work-history-company {
+    margin-bottom: 22px;
+
+    color: var(--slate-500);
+    font-size: 0.9rem;
+    font-weight: 650;
+}
+
+.work-history-duties {
+    padding-left: 20px;
+    color: var(--slate-600);
+}
+
+.work-history-duties li {
+    margin-bottom: 12px;
+    padding-left: 4px;
+    font-size: 0.92rem;
+}
+
+.work-history-duties li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   16. CONTACT
    ========================================================= */
 
 .contact-section {
@@ -1391,13 +1453,15 @@ button:focus-visible {
         grid-template-columns: 1fr;
     }
 
-    .approach-grid {
+    .approach-grid,
+    .work-history-grid {
         grid-template-columns: 1fr;
     }
 
     .project-card,
     .skill-card,
     .experience-card,
+    .work-history-card,
     .highlight-card {
         padding: 25px;
     }
